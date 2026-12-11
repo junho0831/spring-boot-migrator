@@ -2,7 +2,7 @@
 
 Different classes exist to help writing tests for ``Recipe``s, ``Condition``s and ``Action``s.
 
-=== Running OpenRewrite Spring Recipes Tests (English)
+=== Running OpenRewrite Spring Recipes Tests
 
 If you run tests in `components/openrewrite-spring-recipes` as a single module,
 dependency resolution can fail because it depends on internal SNAPSHOT artifacts
